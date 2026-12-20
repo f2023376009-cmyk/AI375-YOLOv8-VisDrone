@@ -1,0 +1,4 @@
+runs/**/weights/*.pt
+!models/best.pt
+.ipynb_checkpoints/
+__pycache__/
